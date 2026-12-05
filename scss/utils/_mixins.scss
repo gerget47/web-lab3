@@ -1,0 +1,11 @@
+@mixin from-width($width) {
+  @media (min-width: $width) {
+    @content;
+  }
+}
+
+@mixin flex-row($gap: 8px 20px) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $gap;
+}

@@ -1,0 +1,21 @@
+@use '../utils/variables' as v;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font-family: v.$font-stack;
+  font-size: v.$font-size-base;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  margin: 0 0 8px;
+  line-height: 1.25;
+}
+
+p { margin: 0 0 8px; }
+a { color: var(--primary); }
+button, input, textarea { font: inherit; }

@@ -1,0 +1,21 @@
+@use '../utils/variables' as v;
+
+:root {
+  color-scheme: light;
+  --page: #fff;
+  --text: #{v.$color-text};
+  --panel: #eee;
+  --image-bg: #f3f3f3;
+  --border: #{v.$color-border};
+  --primary: #{v.$color-primary};
+
+  &[data-theme='dark'] {
+    color-scheme: dark;
+    --page: #1d1d1d;
+    --text: #eee;
+    --panel: #2b2b2b;
+    --image-bg: #333;
+    --border: #777;
+    --primary: #a9cbff;
+  }
+}

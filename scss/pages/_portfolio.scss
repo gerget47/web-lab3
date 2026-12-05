@@ -1,0 +1,30 @@
+@use '../utils/variables' as v;
+@use '../utils/mixins' as m;
+
+.page {
+  padding: 32px 0;
+  section + section { margin-top: 32px; }
+}
+
+.portfolio__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+
+  @include m.from-width(v.$tablet) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include m.from-width(v.$desktop) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.contacts {
+  &__list {
+    @include m.flex-row;
+    font-style: normal;
+  }
+
+  &__button { margin-top: 12px; }
+}

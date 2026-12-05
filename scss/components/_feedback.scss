@@ -1,0 +1,28 @@
+@use '../utils/mixins' as m;
+
+.feedback {
+  width: min(440px, 100% - 32px);
+  border: 1px solid var(--border);
+  background: var(--page);
+  color: var(--text);
+
+  &::backdrop { background: rgb(0 0 0 / 55%); }
+
+  &__header {
+    @include m.flex-row(8px);
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__field {
+    display: block;
+    margin: 8px 0;
+  }
+
+  &__input {
+    display: block;
+    width: 100%;
+  }
+
+  &__status { margin-top: 8px; }
+}
